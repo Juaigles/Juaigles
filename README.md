@@ -54,7 +54,5 @@
 
 <div align="center">
   <h2>📊 GitHub Stats</h2>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Juaigles&theme=react-dark&hide_border=true" alt="Activity Graph" width="90%" />
-  <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=Juaigles&label=Profile%20views&color=20232a&style=for-the-badge" alt="Profile views" />
 </div>
