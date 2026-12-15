@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>👤 Jota Iglesias — Fullstack Developer</h1>
+  <h1>👤 Juan Iglesias — Fullstack Developer</h1>
   <p>🔭 Fullstack developer building products end to end: APIs, data, web apps, desktop tools and multi-agent AI systems.</p>
   <p>
     <a href="https://github.com/Juaigles">GitHub</a> •
