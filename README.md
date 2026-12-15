@@ -61,6 +61,7 @@
 <div align="center">
   <a href="https://orcid.org/0009-0005-4310-957X">ORCID</a> •
   <a href="https://www.linkedin.com/in/juaigles/">LinkedIn</a> •
+  <a href="juaigles42@gmail.com">Mail</a> •
   <span>📍 Spain</span>
 </div>
 
